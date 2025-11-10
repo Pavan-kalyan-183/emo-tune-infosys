@@ -1,0 +1,66 @@
+.recommender-container {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #0a0f1c, #1b2845, #2e4482);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.recommender-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 25px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+  padding: 50px;
+  text-align: center;
+  max-width: 700px;
+  transition: all 0.3s ease;
+}
+
+.recommender-card:hover {
+  box-shadow: 0 0 45px rgba(0, 255, 255, 0.6);
+  transform: scale(1.03);
+}
+
+.recommender-title {
+  font-size: 2rem;
+  color: #00ffff;
+  margin-bottom: 15px;
+}
+
+.recommender-subtitle {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.recommender-actions {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.action-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(0, 255, 255, 0.3);
+  border-radius: 15px;
+  width: 160px;
+  padding: 20px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.action-card:hover {
+  background: rgba(0, 255, 255, 0.15);
+  transform: scale(1.08);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+}
+
+.action-icon {
+  font-size: 2rem;
+  color: #00ffff;
+  margin-bottom: 10px;
+}

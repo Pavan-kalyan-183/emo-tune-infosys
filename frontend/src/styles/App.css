@@ -1,0 +1,24 @@
+/* Global theme for EmoTune app */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0a0f1c, #1b2845, #2e4482);
+  color: white;
+}
+
+button {
+  background: #00ffff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  color: #0a0f1c;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #00b8b8;
+}
